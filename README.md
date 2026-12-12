@@ -1,6 +1,8 @@
 # Word Clipper
 
-A cross-platform tool to extract video clips based on words found in subtitle files.
+A cross-platform tool to extract video clips based on words found in subtitle files. Pick a video and its `.srt`, type a word or phrase, and it cuts a clip around every line where it is spoken (Tkinter GUI, clipping done with ffmpeg).
+
+Status: works, last changed October 2025.
 
 ## Features
 
